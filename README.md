@@ -11,7 +11,6 @@
 ![LangChain](https://img.shields.io/badge/LangChain-1e2228?style=flat-square&logo=langchain&logoColor=white)
 ![CrewAI](https://img.shields.io/badge/CrewAI-1e2228?style=flat-square&logo=crewai&logoColor=FF5A50)
 ![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI%20Agents%20SDK-1e2228?style=flat-square&logo=openai&logoColor=white)
-![PEFT](https://img.shields.io/badge/PEFT-1e2228?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-1e2228?style=flat-square&logo=ollama&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-1e2228?style=flat-square&logo=googlegemini&logoColor=8E75B2)
 ![Groq](https://img.shields.io/badge/Groq-1e2228?style=flat-square)
