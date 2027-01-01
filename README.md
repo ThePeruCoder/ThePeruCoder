@@ -1,11 +1,40 @@
-#   About Me:
-I’m an explorer interested in AI, LLMs, and the systems behind them.<br>
+**Exploring AI, LLMs, and the systems that power them.**
 
-#   Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![HuggingFace](https://img.shields.io/badge/huggingface-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-%23F97316.svg?style=for-the-badge&logo=gradio&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+>Currently learning Agentic AI and contributing to open source.
+### Tech Stack ⚙️
 
-#   GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=theperucoder&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=theperucoder&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=theperucoder&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+![Python](https://img.shields.io/badge/Python-1e2228?style=flat-square&logo=python&logoColor=3776AB)
+![PyTorch](https://img.shields.io/badge/PyTorch-1e2228?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![Hugging Face Transformers](https://img.shields.io/badge/Hugging%20Face%20Transformers-1e2228?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![PostgreSQL / pgvector](https://img.shields.io/badge/PostgreSQL%20%2F%20pgvector-1e2228?style=flat-square&logo=postgresql&logoColor=4169E1)![LangGraph](https://img.shields.io/badge/LangGraph-1e2228?style=flat-square&logo=langchain&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1e2228?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1e2228?style=flat-square&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-1e2228?style=flat-square&logo=crewai&logoColor=FF5A50)
+![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI%20Agents%20SDK-1e2228?style=flat-square&logo=openai&logoColor=white)
+![PEFT](https://img.shields.io/badge/PEFT-1e2228?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-1e2228?style=flat-square&logo=ollama&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-1e2228?style=flat-square&logo=googlegemini&logoColor=8E75B2)
+![Groq](https://img.shields.io/badge/Groq-1e2228?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-1e2228?style=flat-square)
+![Chroma](https://img.shields.io/badge/Chroma-1e2228?style=flat-square)
+![FlashRank](https://img.shields.io/badge/FlashRank-1e2228?style=flat-square)
+![RAGAS](https://img.shields.io/badge/RAGAS-1e2228?style=flat-square)
+![Tavily](https://img.shields.io/badge/Tavily-1e2228?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-1e2228?style=flat-square&logo=numpy&logoColor=4DABCF)
+![Pandas](https://img.shields.io/badge/Pandas-1e2228?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1e2228?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1e2228?style=flat-square)
+![C](https://img.shields.io/badge/C-1e2228?style=flat-square&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C++-1e2228?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Rust](https://img.shields.io/badge/Rust-1e2228?style=flat-square&logo=rust&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1e2228?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Bash](https://img.shields.io/badge/Bash-1e2228?style=flat-square&logo=gnubash&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-1e2228?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+![Gradio](https://img.shields.io/badge/Gradio-1e2228?style=flat-square&logo=gradio&logoColor=F97316)
+![Docker](https://img.shields.io/badge/Docker-1e2228?style=flat-square&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/Linux-1e2228?style=flat-square&logo=linux&logoColor=FCC624)
+![Git](https://img.shields.io/badge/Git-1e2228?style=flat-square&logo=git&logoColor=F05032)
 
+### Open Source
+
+[GitHub contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AThePeruCoder+-user%3AThePeruCoder&type=pullrequests)
